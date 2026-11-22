@@ -20,7 +20,13 @@ steamAppId: 3887700
 steamUrl: "https://store.steampowered.com/app/3887700/"
 website: "https://gf.sunborngame.com/"
 tags: ["girls-frontline", "steam", "gacha"]
+wip: true
+noindex: true
+pagefind: false
+reviewed: 2026-11-17
 ---
+This page records the game’s current compatibility information. A complete written installation guide is not available yet.
+
 
 > **Works out of the box.** Girls' Frontline is free on **Steam** (app 3887700) and runs with the default Steam Proton settings. Gameplay proof is below.
 
@@ -30,12 +36,6 @@ tags: ["girls-frontline", "steam", "gacha"]
 |------|-------|
 | **Steam** | Native or Flatpak |
 | **Proton** | Start with the default; switch to a community build (DW-Proton / Proton-GE via [ProtonPlus](https://flathub.org/en/apps/com.vysp3r.ProtonPlus)) if it does not launch |
-
-## Steps
-
-<!-- TODO: install from Steam, set the compatibility tool, first launch and login -->
-
-## Troubleshooting
 
 ## Gameplay
 

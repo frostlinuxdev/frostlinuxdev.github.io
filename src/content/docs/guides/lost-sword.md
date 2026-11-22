@@ -18,7 +18,11 @@ steamUrl: "https://store.steampowered.com/app/5009850/"
 website: "https://lostsword.wemadeconnect.com/"
 tags: ["lost-sword", "steam", "gacha"]
 head: [{"tag": "meta", "attrs": {"name": "keywords", "content": "Lost Sword on Linux, Lost Sword Linux guide, Lost Sword Steam Proton"}}]
+pagefind: false
+reviewed: 2026-11-17
 ---
+This page records the game’s current compatibility information. A complete written installation guide is not available yet.
+
 
 > **Upcoming on Steam — not released yet.** Lost Sword has a Steam page (app 5009850, free, Wemade Connect), so plan for the usual Steam + Proton route. Add the real steps once it launches.
 
@@ -28,12 +32,6 @@ head: [{"tag": "meta", "attrs": {"name": "keywords", "content": "Lost Sword on L
 |------|-------|
 | **Steam** | Native or Flatpak, once the game is released |
 | **Proton** | Start with the default; fall back to a community build (DW-Proton / Proton-GE via [ProtonPlus](https://flathub.org/en/apps/com.vysp3r.ProtonPlus)) if needed |
-
-## Steps
-
-<!-- TODO: after release — install from Steam, set the compatibility tool, first launch and login -->
-
-## Troubleshooting
 
 ## Frequently asked questions
 

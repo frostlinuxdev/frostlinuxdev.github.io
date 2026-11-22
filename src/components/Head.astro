@@ -63,6 +63,7 @@ const jsonLd = isHome
 				'@context': 'https://schema.org',
 				'@type': 'Article',
 				headline: title,
+				...(data.reviewed ? { dateModified: new Date(data.reviewed).toISOString() } : {}),
 				description,
 				image: ogImage,
 				author: publisher,

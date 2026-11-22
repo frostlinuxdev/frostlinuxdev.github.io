@@ -17,17 +17,17 @@ steamAppId: 1973530
 protondbTier: "platinum"
 steamUrl: "https://store.steampowered.com/app/1973530/"
 tags: ["limbus-company", "gacha"]
+pagefind: false
+reviewed: 2026-11-17
 ---
+This page records the game’s current compatibility information. A complete written installation guide is not available yet.
+
 
 ## What you need
 
 | Item | Description |
 |------|-------------|
 | **Steam** | Installs and launches the game |
-
-## Steps
-
-## Troubleshooting
 
 ## Frequently asked questions
 

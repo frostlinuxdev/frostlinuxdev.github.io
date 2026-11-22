@@ -41,18 +41,40 @@ is set.
 | `image` | Card image (16:9), relative to `public/` (e.g. `/images/nikke/thumb.webp`). |
 | `heroImage` | Optional wide banner shown at the top of the guide page (e.g. `/images/nikke/hero.webp`). |
 | `steamAppId` | Steam app id — enables the ProtonDB button, the "ProtonDB says it works" badge and the `scripts/fetch-images.py` art pull. |
-| `nadare` | Shows the Nadare beta badge/callout. |
+| `nadare` | Shows the Nadare badge/callout. |
 | `draft` | `true` hides the page from production builds. |
 
-Multi-launcher guides use a folder — the `index` is the hub and the sub-pages are
-separate guides. Put `game:` on the hub only, so the lists show one card:
+`wip: true` keeps an unfinished page out of the A–Z guide menu and the completed
+cards. It remains available under “Guides in preparation”. Pair it with
+`noindex: true` and `pagefind: false`. Compatibility (`status`) and written-guide
+completeness (`wip`) are independent. Keep historical instructions in
+`retired-guides/`, outside the published content tree, and redirect old URLs.
 
+Set `reviewed` to the actual editorial review date. Record `lastTested`,
+`testedDistro` and `testedRunner` only when supported by real test evidence;
+do not infer a test date from a git commit or a wording change.
+
+## Launch checks
+
+```sh
+npm run test
+npm run check
+npm run build:public
 ```
-src/content/docs/guides/chaos-zero-nightmare/
-├── index.mdx    # hub (has `game:`)
-├── faugus.md    # sub-page (no `game:`)
-└── heroic.md
-```
+
+The public build uses `https://frostlinuxdev.github.io` and links to the dedicated
+site at `https://nadare.app`. Ensure that site is publicly reachable before
+publishing. The LAN Docker compose overrides both origins with the previews.
+`check-launch.mjs --public` rejects LAN preview URLs in generated public HTML.
+The current release is looked up at build time and again when the AppImage link
+is clicked. A direct HTML link to the build's known version works without
+JavaScript or when the API is unavailable; its version is displayed explicitly.
+Update `src/data/nadare-release.json` after a new release for offline builds.
+Do not download release assets to validate the links; use release API metadata.
+
+The `launch` branch above is historical; current launch fixes are based on
+`main`. Pushing `main` to GitHub publishes it; local commits and preview rebuilds
+do not authorise that push.
 
 ## Images
 

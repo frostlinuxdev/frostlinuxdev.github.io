@@ -15,7 +15,11 @@ onSteam: false
 website: "https://silverpalace.elementagames.com/en-us/"
 tags: ["silver-palace", "gacha"]
 head: [{"tag": "meta", "attrs": {"name": "keywords", "content": "Silver Palace on Linux, Silver Palace Linux guide, Silver Palace Heroic Proton"}}]
+pagefind: false
+reviewed: 2026-11-17
 ---
+This page records the game’s current compatibility information. A complete written installation guide is not available yet.
+
 
 > **Tested — beta build in Heroic.** The PC client (Elementa Games) was tested in a [Heroic](https://flathub.org/en/apps/com.heroicgameslauncher.hgl)/Faugus prefix during the beta. Gameplay video coming later (possibly unlisted).
 
@@ -26,12 +30,6 @@ head: [{"tag": "meta", "attrs": {"name": "keywords", "content": "Silver Palace o
 | **PC client** | From the [official site](https://silverpalace.elementagames.com/en-us/) (PC build) |
 | **Heroic or [Faugus Launcher](https://flathub.org/en/apps/io.github.Faugus.faugus-launcher)** | To run the installer in a Wine prefix |
 | **Proton** | Community build (DW-Proton / Proton-GE via [ProtonPlus](https://flathub.org/en/apps/com.vysp3r.ProtonPlus)) is the likely pick |
-
-## Steps
-
-<!-- TODO: installer, runner selection, first launch and login -->
-
-## Troubleshooting
 
 ## Frequently asked questions
 

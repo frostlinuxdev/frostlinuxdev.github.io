@@ -15,10 +15,11 @@ website: "https://arknights.global/"
 nadare: true
 tags: ["arknights", "gacha"]
 head: [{"tag": "meta", "attrs": {"name": "keywords", "content": "Arknights on Linux, Arknights Linux guide"}}]
+reviewed: 2026-11-17
 ---
 
-:::tip[Nadare (beta): one-click install]
-This game is supported by **Nadare**, a launcher that installs and configures it for you in one click. It is in beta, so the manual guide below always works as a fallback. [Learn more about Nadare](/nadare/).
+:::tip[Our launcher: Nadare]
+This game is supported by **Nadare**, a launcher that installs and configures it for you in one click. Nadare is our own launcher. The manual method is documented below. [Learn more about Nadare](/nadare/).
 :::
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/IyEp4NrIGFU" title="YouTube video player" loading="lazy" allowfullscreen></iframe>

@@ -21,10 +21,11 @@ protondbTier: "gold"
 steamUrl: "https://store.steampowered.com/app/4508340/"
 tags: ["neverness-to-everness", "gacha"]
 nadare: true
+reviewed: 2026-11-17
 ---
 
-:::tip[Nadare (beta): one-click install]
-**Nadare**, a launcher that installs and configures this game for you, supports it. Open the Store, press **Install**, then **Play**. Tier: **Verified** Verified: a maintainer installed it through Nadare and played it past the title screen. The direct install is Verified; running the publisher's own launcher is Experimental. It is in beta, so the manual guide below always works as a fallback. [Learn more about Nadare](/nadare/).
+:::tip[Our launcher: Nadare]
+**Nadare**, a launcher that installs and configures this game for you, supports it. Open the Store, press **Install**, then **Play**. Tier: **Verified**: installed through Nadare and played past the title screen. The direct install is Verified; running the publisher's own launcher is Experimental. Nadare is our own launcher. The manual method is documented below. [Learn more about Nadare](/nadare/).
 :::
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/CGmwdh34jhk" title="YouTube video player" loading="lazy" allowfullscreen></iframe>

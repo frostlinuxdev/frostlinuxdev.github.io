@@ -8,6 +8,10 @@ export const collections = {
 		schema: docsSchema({
 			extend: z.object({
 				date: z.coerce.date().optional(),
+				reviewed: z.coerce.date().optional(),
+				lastTested: z.coerce.date().optional(),
+				testedDistro: z.string().optional(),
+				testedRunner: z.string().optional(),
 				author: z.string().optional(),
 				category: z.string().optional(),
 				game: z.string().optional(),

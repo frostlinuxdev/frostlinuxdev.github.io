@@ -5,10 +5,12 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node scripts/check-launch.mjs",
     "preview": "astro preview",
     "check": "astro check",
-    "astro": "astro"
+    "astro": "astro",
+    "test": "python3 -m unittest discover -s tests && node --test tests/*.test.mjs",
+    "build:public": "SITE_URL=https://frostlinuxdev.github.io PUBLIC_NADARE_SITE_URL=https://nadare.app astro build && node scripts/check-launch.mjs --public"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",

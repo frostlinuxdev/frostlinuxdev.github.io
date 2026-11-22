@@ -1,0 +1,33 @@
+---
+import cached from '../data/nadare-release.json';
+import { latestRelease } from '../data/nadare-release.mjs';
+const release = await latestRelease(cached);
+---
+<div class="download-card">
+  <a href={release.url} data-appimage-download data-version={release.version}>Download AppImage</a>
+  <p>One file to run on your Linux desktop.</p>
+  <small data-download-version>Version {release.version} · checked when this page was built</small>
+  <p data-download-status role="status" aria-live="polite"></p>
+</div>
+
+<script>
+  import { latestRelease } from '../data/nadare-release.mjs';
+  document.querySelectorAll<HTMLAnchorElement>('[data-appimage-download]').forEach((link) => {
+    link.addEventListener('click', async (event) => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      if (link.getAttribute('aria-busy') === 'true') return;
+      const status = link.parentElement?.querySelector<HTMLElement>('[data-download-status]');
+      link.setAttribute('aria-busy', 'true');
+      if (status) status.textContent = 'Checking for the latest AppImage…';
+      const cached = { url: link.href, version: link.dataset.version ?? '' };
+      const release = await latestRelease(cached);
+      link.href = release.url;
+      const version = link.parentElement?.querySelector<HTMLElement>('[data-download-version]');
+      if (version) version.textContent = `Version ${release.version}`;
+      if (status) status.textContent = `Starting the download of Nadare ${release.version}.`;
+      link.removeAttribute('aria-busy');
+      window.location.assign(release.url);
+    });
+  });
+</script>

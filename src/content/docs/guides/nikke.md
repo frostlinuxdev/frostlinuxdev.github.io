@@ -12,6 +12,7 @@ onSteam: false
 website: "https://nikke-en.com/"
 tags: ["nikke", "heroic", "proton", "gacha"]
 nadare: false
+reviewed: 2026-11-17
 ---
 
 :::caution[NIKKE PC launcher: tampered scripts, fixed by the publisher on 4 November 2026]

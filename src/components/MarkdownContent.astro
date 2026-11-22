@@ -10,15 +10,18 @@ const launcherUrl: string | undefined = data.launcherUrl;
 const launcherName: string | undefined = data.launcherName;
 const game: string | undefined = data.game;
 const hero: string | undefined = data.heroImage;
+const isCzn = game === 'Chaos Zero Nightmare';
 const steamSoon = Boolean(data.steamComingSoon) && !data.onSteam;
 const steamAppId: number | undefined = data.steamAppId;
 const tier: string | undefined = data.protondbTier;
 const show = Boolean(steamUrl || website || launcherUrl);
 const wip = Boolean(data.wip);
+const reviewed = data.reviewed ? new Date(data.reviewed).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : undefined;
+const tested = data.lastTested ? new Date(data.lastTested).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : undefined;
 const isGuidePage = Boolean(game) && Astro.url.pathname.startsWith('/guides/');
 let related: { href: string; label: string }[] = [];
 if (isGuidePage) {
-	const all = await getCollection('docs', ({ id, data }) => id.startsWith('guides/') && !!data.game);
+	const all = await getCollection('docs', ({ id, data }) => id.startsWith('guides/') && !!data.game && !data.wip);
 	const slug = (id: string) => id.replace(/\/index$/, '').split('/').slice(0, 2).join('/');
 	const self = slug(Astro.locals.starlightRoute.entry.id);
 	const seen = new Set([self]);
@@ -35,7 +38,7 @@ if (isGuidePage) {
 
 {wip && (
 	<aside class="wip-note" role="note">
-		<strong>Work in progress.</strong> This guide has not been fully tested by me yet and may change or have gaps. {DISCORD_URL && <>Spotted a problem? Tell us on <a href={DISCORD_URL}>Discord</a>.</>}
+		<strong>Written guide in preparation.</strong> Game compatibility is listed separately; this page is not a complete installation guide. {DISCORD_URL && <>Spotted a problem? Tell us on <a href={DISCORD_URL}>Discord</a>.</>}
 	</aside>
 )}
 
@@ -48,7 +51,7 @@ if (isGuidePage) {
 {show && (
 	<aside class="get-game">
 		<div class="txt">
-			<strong>Get {game ?? 'the game'}</strong>
+			<strong>{isCzn ? `About ${game}` : `Get ${game ?? 'the game'}`}</strong>
 			<span>Official {steamUrl && website ? 'store page and website' : steamUrl ? (steamSoon ? 'store page (coming soon)' : 'Steam page') : 'website'}{launcherUrl ? ' and launcher' : ''}</span>
 		</div>
 		<div class="links">
@@ -59,7 +62,7 @@ if (isGuidePage) {
 			)}
 			{website && (
 				<a class="btn" href={website} target="_blank" rel="noopener">
-					Official website
+					{isCzn ? 'Game info' : 'Official website'}
 				</a>
 			)}
 			{launcherUrl && (
@@ -76,6 +79,7 @@ if (isGuidePage) {
 	</aside>
 )}
 
+{isGuidePage && reviewed && <p class="guide-reviewed">Guide reviewed {reviewed}. {tested ? `Game last tested ${tested}.` : 'Game test date not recorded.'} {data.testedDistro && <>Tested on {data.testedDistro}.</>} {data.testedRunner && <>Runner: {data.testedRunner}.</>}</p>}
 <Default><slot /></Default>
 
 {related.length > 0 && (

@@ -8,5 +8,7 @@
  "/posts/nikkeonlinux/index/heroic/": "/guides/nikke/",
  "/posts/nikkeonlinux/index/protonplus/": "/guides/nikke/",
  "/posts/chaoszeronightmareonlinux2026/": "/guides/chaos-zero-nightmare/",
- "/posts/": "/games/"
+ "/posts/": "/games/",
+ "/guides/chaos-zero-nightmare/faugus/": "/guides/chaos-zero-nightmare/",
+ "/guides/chaos-zero-nightmare/heroic/": "/guides/chaos-zero-nightmare/"
 }

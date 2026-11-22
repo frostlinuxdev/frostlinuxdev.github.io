@@ -17,10 +17,11 @@ protondbTier: "gold"
 steamUrl: "https://store.steampowered.com/app/3347400/"
 tags: ["girls-frontline-2", "gacha"]
 nadare: true
+reviewed: 2026-11-17
 ---
 
-:::tip[Nadare (beta): one-click install]
-**Nadare**, a launcher that installs and configures this game for you, supports it. Open the Store, press **Install**, then **Play**. Tier: **Verified** Verified: a maintainer installed it through Nadare and played it past the title screen. The Darkwinter build is Verified; the Haoplay global build is Experimental. It is in beta, so the manual guide below always works as a fallback. [Learn more about Nadare](/nadare/).
+:::tip[Our launcher: Nadare]
+**Nadare**, a launcher that installs and configures this game for you, supports it. Open the Store, press **Install**, then **Play**. Tier: **Verified**: installed through Nadare and played past the title screen. Nadare’s direct Darkwinter and Haoplay global downloads are Verified. The separate Haoplay publisher-launcher route is Experimental. Nadare is our own launcher. The manual method is documented below. [Learn more about Nadare](/nadare/).
 :::
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/XIL1E97HWHA" title="YouTube video player" loading="lazy" allowfullscreen></iframe>
@@ -44,7 +45,7 @@ Girls' Frontline 2: Exilium has two clients on Linux. The Dark Winter version sh
 6. The game appears in Lutris. Launch it, press **Start**, and let it update.
 
 ## Steam / manual method
-A manual Steam method is also shown in the video and is more work. Write this section from the video and the community guide it follows.
+The video above also covers a manual Steam setup. Written steps for that route are not available yet; the Lutris method is documented above.
 
 ## Dark Winter version
 Select your Wine runner and play; it should work out of the box.

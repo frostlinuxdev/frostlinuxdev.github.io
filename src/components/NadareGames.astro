@@ -1,30 +1,27 @@
 ---
-import { NADARE_URL } from '../site.config.mjs';
+import NadareAppImageDownload from './NadareAppImageDownload.astro';
 ---
-<p class="cta">
-	<a href={NADARE_URL} target="_blank" rel="noopener">Download Nadare (AppImage)</a>
-	<span class="beta">Beta</span>
-</p>
-<p class="cta-note">One file, nothing to install. On the page that opens, download the file that ends in <code>.AppImage</code>.</p>
-
-<style>
-	.cta-note { margin-block: -0.5rem 1.25rem; font-size: var(--sl-text-sm); color: var(--sl-color-gray-2); }
-	.cta { display: flex; align-items: center; gap: 0.75rem; margin-block: 1.25rem; }
-	.cta a {
-		padding: 0.6rem 1.1rem;
-		border-radius: 0.4rem;
-		background: var(--sl-color-accent);
-		color: var(--sl-color-black);
-		font-weight: 600;
-		text-decoration: none;
-	}
-	.beta {
-		font-size: var(--sl-text-xs);
-		padding: 0.15rem 0.5rem;
-		border: 1px solid var(--sl-color-accent);
-		border-radius: 999px;
-		color: var(--sl-color-accent-high);
-		text-transform: uppercase;
-		letter-spacing: 0.04em;
-	}
+<div class="nadare-downloads">
+  <div class="download-card">
+    <strong>Recommended</strong>
+    <p><a href="https://flatpak.nadare.app/nadare.flatpak">Install Nadare (Flatpak)</a></p>
+    <p>Your software centre installs Nadare and keeps it updated from our repository.</p>
+    <small>Works with Bazaar on Bazzite and Nobara, GNOME Software, and KDE Discover.</small>
+  </div>
+  <details>
+    <summary>Alternative: portable AppImage</summary>
+    <NadareAppImageDownload />
+  </details>
+</div>
+<style is:global>
+  .nadare-downloads { display: grid; grid-template-columns: 1fr; gap: 1rem; margin-block: 1.5rem; }
+  .nadare-downloads .download-card { border: 1px solid var(--sl-color-gray-5); border-radius: 0.6rem; padding: 1.25rem; margin: 0; }
+  .nadare-downloads .download-card a { display: inline-block; padding: 0.7rem 1rem; border-radius: 0.4rem; background: var(--sl-color-accent); color: var(--sl-color-black); font-weight: 600; text-decoration: none; }
+  .nadare-downloads .download-card a:hover { text-decoration: underline; }
+  .nadare-downloads .download-card a:focus-visible { outline: 2px solid var(--sl-color-text-accent); outline-offset: 3px; }
+  .nadare-downloads .download-card p { margin-block: 0.75rem 0; }
+  .nadare-downloads .download-card small { display: block; margin-top: 0.75rem; }
+  .nadare-downloads [data-download-status]:empty { display: none; }
+  .nadare-downloads > details { border: 1px solid var(--sl-color-gray-5); border-radius: 0.6rem; margin: 0; padding: 1rem; }
+  .nadare-downloads > details .download-card { border: 0; padding-inline: 0; }
 </style>

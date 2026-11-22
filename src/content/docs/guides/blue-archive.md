@@ -21,10 +21,11 @@ protondbTier: "platinum"
 steamUrl: "https://store.steampowered.com/app/3557620/"
 tags: ["blue-archive", "gacha"]
 nadare: true
+reviewed: 2026-11-17
 ---
 
-:::tip[Nadare (beta): Steam Set up]
-**Nadare** can add this Steam game to its library and open a **Set up** checklist (it starts on Proton Experimental). Every step asks first and has **Undo**. Steam stays the downloader. Tier: **Verified**. It is in beta, so the manual steps below always work. [Learn more about Nadare](/nadare/).
+:::tip[Our launcher: Nadare Steam setup]
+**Nadare** can add this Steam game to its library and open a **Set up** checklist (it starts on Proton Experimental). Every step asks first and has **Undo**. Steam stays the downloader. Tier: **Verified**. Nadare is our own launcher. Steam still installs and updates the game. [Learn more about Nadare](/nadare/).
 :::
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/fkXJltMVoNM" title="YouTube video player" loading="lazy" allowfullscreen></iframe>

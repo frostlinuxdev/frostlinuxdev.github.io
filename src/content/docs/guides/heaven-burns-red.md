@@ -13,7 +13,11 @@ protonVersion: ""
 onSteam: false
 website: "https://heavenburnsred.yo-star.com/"
 tags: ["heaven-burns-red", "gacha"]
+pagefind: false
+reviewed: 2026-11-17
 ---
+This page records the game’s current compatibility information. A complete written installation guide is not available yet.
+
 
 ## What you need
 
@@ -21,10 +25,6 @@ tags: ["heaven-burns-red", "gacha"]
 |------|-------------|
 | **Official installer** | From the [game's website](https://heavenburnsred.yo-star.com/) |
 | **Launcher** | [Heroic](https://flathub.org/en/apps/com.heroicgameslauncher.hgl), [Faugus](https://flathub.org/en/apps/io.github.Faugus.faugus-launcher) or [Lutris](https://flathub.org/en/apps/net.lutris.Lutris) |
-
-## Steps
-
-## Troubleshooting
 
 ## Frequently asked questions
 

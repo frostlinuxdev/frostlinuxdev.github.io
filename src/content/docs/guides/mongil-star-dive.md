@@ -16,10 +16,11 @@ gameplay:
 onSteam: false
 tags: ["mongil-star-dive", "gacha"]
 nadare: true
+reviewed: 2026-11-17
 ---
 
-:::tip[Nadare (beta): one-click install]
-**Nadare**, a launcher that installs and configures this game for you, supports it. Open the Store, press **Install**, then **Play**. Tier: **Verified** Verified: a maintainer installed it through Nadare and played it past the title screen. It is in beta, so the manual guide below always works as a fallback. [Learn more about Nadare](/nadare/).
+:::tip[Our launcher: Nadare]
+**Nadare**, a launcher that installs and configures this game for you, supports it. Open the Store, press **Install**, then **Play**. Tier: **Verified**: installed through Nadare and played past the title screen. Nadare is our own launcher. The manual method is documented below. [Learn more about Nadare](/nadare/).
 :::
 
 > There are two ways to launch the game: the official **Netmarble Launcher** (run through Heroic) and the native community **[`stardive-launcher`](https://github.com/Shidohs/stardive-launcher)**. Both need verifying on a current install before this guide is published.

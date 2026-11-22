@@ -16,6 +16,7 @@ steamAppId: 3950020
 protondbTier: "gold"
 steamUrl: "https://store.steampowered.com/app/3950020/"
 tags: ["duet-night-abyss", "gacha"]
+reviewed: 2026-11-17
 ---
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/_1hi3PAsVco" title="YouTube video player" loading="lazy" allowfullscreen></iframe>

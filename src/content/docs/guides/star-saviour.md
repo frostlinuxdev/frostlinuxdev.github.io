@@ -20,6 +20,7 @@ steamAppId: 3609080
 protondbTier: "platinum"
 steamUrl: "https://store.steampowered.com/app/3609080/"
 tags: ["star-saviour", "gacha"]
+reviewed: 2026-11-17
 ---
 
 Star Saviour runs on Linux through **Steam** with the default Proton settings. There is nothing to install or configure besides the game itself.

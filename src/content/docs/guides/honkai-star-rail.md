@@ -16,10 +16,13 @@ onSteam: false
 website: "https://hsr.hoyoverse.com/"
 tags: ["honkai-star-rail", "gacha"]
 nadare: true
+noindex: true
+pagefind: false
+reviewed: 2026-11-17
 ---
 
-:::tip[Nadare (beta): one-click install]
-**Nadare**, a launcher that installs and configures this game for you, supports it. Open the Store, press **Install**, then **Play**. Tier: **Verified** Verified: a maintainer installed it through Nadare and played it past the title screen. It is in beta, so the manual guide below always works as a fallback. [Learn more about Nadare](/nadare/).
+:::tip[Our launcher: Nadare]
+**Nadare**, a launcher that installs and configures this game for you, supports it. Open the Store, press **Install**, then **Play**. Tier: **Verified**: installed through Nadare and played past the title screen. Nadare is our own launcher. The manual method is documented below. [Learn more about Nadare](/nadare/).
 :::
 
 > **Works.** Tested on Linux with the **DW-Proton (Dawn Winery)** runner through the Honkers Railway Launcher. No video yet.

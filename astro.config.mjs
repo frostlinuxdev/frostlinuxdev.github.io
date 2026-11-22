@@ -9,6 +9,7 @@ import redirects from './redirects.json' with { type: 'json' };
 
 const isDev = process.argv.includes('dev');
 const guidesDir = path.resolve('src/content/docs/guides');
+const archiveUrls = ['/older-gpus/'];
 
 // Read a guide file's front matter block.
 function frontmatter(file) {
@@ -20,7 +21,7 @@ function frontmatter(file) {
 // group whose children are its sub-pages (e.g. chaos-zero-nightmare/{faugus,heroic}).
 function guideGroups() {
 	const items = [];
-	const isDraft = (fm) => !isDev && /^draft:\s*true/m.test(fm);
+	const isDraft = (fm) => /^wip:\s*true/m.test(fm) || (!isDev && /^draft:\s*true/m.test(fm));
 	const gameOf = (fm, fallback) => fm.match(/^game:\s*"(.*)"/m)?.[1] ?? fallback;
 
 	for (const entry of fs.readdirSync(guidesDir, { withFileTypes: true })) {
@@ -73,7 +74,7 @@ export default defineConfig({
 	site: process.env.SITE_URL || 'https://frostlinuxdev.github.io',
 	redirects,
 	integrations: [
-		sitemap({ filter: (page) => !noindexUrls.some((u) => page.endsWith(u)) }),
+		sitemap({ filter: (page) => ![...noindexUrls, ...archiveUrls].some((u) => page.endsWith(u)) }),
 		starlight({
 			title: 'FrostLinux',
 			customCss: ['./src/styles/custom.css'],

@@ -5,6 +5,7 @@ sidebar:
   label: "Legacy: standalone launcher (bbe)"
 tags: ["pgr", "bbe", "heroic", "gacha"]
 head: [{"tag": "meta", "attrs": {"name": "keywords", "content": "Punishing Gray Raven Linux launcher transparent fix, bbe launcher_main.dll, PGR legacy method"}}]
+reviewed: 2026-11-17
 ---
 
 > **Archived / legacy method.** Use the **[Steam release guide](/guides/punishing-gray-raven/)** instead — it is easier and needs no patches. Keep this page only if you are stuck on the old standalone launcher.

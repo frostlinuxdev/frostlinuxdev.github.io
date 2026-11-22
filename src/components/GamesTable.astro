@@ -5,9 +5,12 @@ const all = await getCollection(
 	'docs',
 	({ id, data }) => id.startsWith('guides/') && (import.meta.env.DEV || !data.draft),
 );
-const rows = all
+const allRows = all
 	.filter((e) => e.data.game)
 	.sort((a, b) => a.data.game!.localeCompare(b.data.game!));
+
+const rows = allRows.filter((e) => !e.data.wip);
+const unfinished = allRows.filter((e) => e.data.wip);
 
 const videoUrl = (e: (typeof rows)[number]): string | undefined => {
 	const id = e.data.gameplay?.[0]?.id ?? e.body?.match(/youtube\.com\/embed\/([\w-]{11})/)?.[1];
@@ -56,7 +59,7 @@ const protondbWorks = (d: (typeof rows)[number]['data']) =>
 ---
 
 <div class="stats">
-	<div><strong>{rows.length}</strong><span>games tracked</span></div>
+	<div><strong>{rows.length}</strong><span>guides available</span></div>
 	<div><strong>{working}</strong><span>confirmed working</span></div>
 	<div><strong>{onSteam}</strong><span>on Steam</span></div>
 </div>
@@ -120,7 +123,7 @@ const protondbWorks = (d: (typeof rows)[number]['data']) =>
 									ProtonDB says it works
 								</span>
 							)}
-							{d.nadare && <span class="badge nadare">Nadare beta</span>}
+							{d.nadare && <span class="badge nadare">Nadare</span>}
 						</div>
 					</div>
 				</a>
@@ -181,6 +184,14 @@ const protondbWorks = (d: (typeof rows)[number]['data']) =>
 		</tbody>
 	</table>
 </div>
+
+{unfinished.length > 0 && (
+  <details class="unfinished-guides">
+    <summary>Guides in preparation ({unfinished.length})</summary>
+    <p>These pages are separate from the completed guides above. A game may have been tested even while its written guide is unfinished.</p>
+    <ul>{unfinished.map((e) => <li><a href={`/${e.id.replace(/\/index$/, '')}/`}>{e.data.game}</a> — {e.data.status === 'works' ? 'game tested; guide in preparation' : 'testing and guide in preparation'}</li>)}</ul>
+  </details>
+)}
 
 <script>
 	const KEY = 'frostlinux-games-prefs';

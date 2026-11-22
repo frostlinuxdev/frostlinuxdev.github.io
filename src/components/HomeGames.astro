@@ -1,14 +1,14 @@
 ---
 import { getCollection } from 'astro:content';
 const all = await getCollection('docs', ({ id, data }) => id.startsWith('guides/') && (import.meta.env.DEV || !data.draft));
-const games = all.filter((e) => e.data.game);
+const games = all.filter((e) => e.data.game && !e.data.wip);
 const working = games.filter((e) => e.data.status === 'works').sort((a, b) => a.data.game!.localeCompare(b.data.game!));
 const total = games.length;
 const onSteam = games.filter((e) => e.data.onSteam).length;
 ---
 <div class="stats">
 	<div><strong>{working.length}</strong><span>confirmed working</span></div>
-	<div><strong>{total}</strong><span>games tracked</span></div>
+	<div><strong>{total}</strong><span>guides available</span></div>
 	<div><strong>{onSteam}</strong><span>on Steam</span></div>
 </div>
 

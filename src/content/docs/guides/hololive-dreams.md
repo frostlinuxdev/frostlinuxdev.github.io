@@ -15,6 +15,9 @@ steamUrl: "https://store.steampowered.com/app/4282500/"
 steamAppId: 4282500
 website: "https://www.hololive-dreams.com/"
 tags: ["hololive-dreams", "steam", "proton", "rhythm"]
+noindex: true
+pagefind: false
+reviewed: 2026-11-17
 ---
 
 > **Works.** Tested on Linux with the **DW-Proton (Dawn Winery)** runner, installed through ProtonPlus.

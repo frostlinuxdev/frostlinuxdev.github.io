@@ -15,6 +15,7 @@ steamAppId: 4813850
 steamUrl: "https://store.steampowered.com/app/4813850/"
 nadare: true
 tags: ["stella-sora", "gacha"]
+reviewed: 2026-11-17
 ---
 
 :::tip[Now on Steam]
@@ -49,16 +50,16 @@ Try a different Proton version, in this order. Install them with ProtonPlus, res
 
 ## Not using Steam?
 
-You can install the official Windows client through Heroic Games Launcher instead. The method is the same as for Arknights, so follow the [Arknights guide](/guides/arknights/) and its [video](https://www.youtube.com/watch?v=IyEp4NrIGFU). Steam is simpler and is the better choice if you have a choice.
+You can install the official Windows client through Heroic Games Launcher instead. The method is the same as for Arknights, so follow the [Arknights guide](/guides/arknights/) and its [video](https://www.youtube.com/watch?v=IyEp4NrIGFU). Use the Steam instructions above if you want Steam to manage the game.
 
-## Nadare (beta)
+## Our launcher: Nadare
 
-If you would rather not set anything up by hand and are not using Steam, **Nadare** can install and configure the non-Steam version for you in one click. It is a beta, so **prefer Steam** and treat Nadare as the fallback. [Learn more about Nadare](/nadare/).
+If you would rather not set anything up by hand and are not using Steam, **Nadare** can install and configure the non-Steam version for you in one click. Nadare is our own launcher for the standalone version; the Steam method is covered above. [Learn more about Nadare](/nadare/).
 
 ## Troubleshooting
 
 - **It does not launch on Steam:** try the Proton versions listed above, in order. Restart Steam after downloading a new runner.
-- **Black screen or crash on first launch:** update your GPU drivers and Vulkan packages, then try a fresh prefix (delete the game's `compatdata` folder and relaunch).
+- **Black screen or crash on first launch:** update your GPU drivers and Vulkan packages, then try a fresh prefix (close Steam and back up or rename only this game’s `compatdata` folder before creating a new prefix; it may contain local saves and settings).
 - Keep your Proton version and GPU drivers up to date; that fixes most issues.
 
 ## Frequently asked questions
@@ -67,7 +68,7 @@ If you would rather not set anything up by hand and are not using Steam, **Nadar
 No. The game runs through Proton or Wine, a compatibility layer for Windows games.
 
 **Should I use Steam or Nadare?**  
-Steam. It is the simplest and most reliable method. Nadare is a beta and is only needed if you are not using Steam.
+Steam. It is the simplest and most reliable method. Nadare is our own launcher and offers the standalone version if you are not using Steam.
 
 **The game does not start. What should I try first?**  
 Update your GPU drivers and Vulkan packages, try the newest Proton (Proton-CachyOS, DW-Proton or Proton-GE), and create a fresh prefix if the old one may be corrupted.

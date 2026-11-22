@@ -20,10 +20,11 @@ protondbTier: "platinum"
 steamUrl: "https://store.steampowered.com/app/4732690/"
 tags: ["arknights-endfield", "gacha"]
 nadare: true
+reviewed: 2026-11-17
 ---
 
-:::tip[Nadare (beta): one-click install]
-**Nadare**, a launcher that installs and configures this game for you, supports it. Open the Store, press **Install**, then **Play**. Tier: **Verified** Verified: a maintainer installed it through Nadare and played it past the title screen. Steam players can also just use the Steam version. It is in beta, so the manual guide below always works as a fallback. [Learn more about Nadare](/nadare/).
+:::tip[Our launcher: Nadare]
+**Nadare**, a launcher that installs and configures this game for you, supports it. Open the Store, press **Install**, then **Play**. Tier: **Verified**: installed through Nadare and played past the title screen. Steam players can also just use the Steam version. Nadare is our own launcher. The manual method is documented below. [Learn more about Nadare](/nadare/).
 :::
 
 :::tip[Now on Steam]
@@ -82,7 +83,7 @@ Dawn Wine Proton is the build most likely to work. If it fails, other Proton ver
 ## Troubleshooting
 
 - **It does not launch on Steam:** make sure the game is actually using **Dawn Wine Proton** (Properties → Compatibility) and that Steam was restarted after downloading the runner.
-- **Black screen or crash on first launch:** update your GPU drivers and Vulkan packages, then try a fresh prefix (delete the game's `compatdata` folder and relaunch).
+- **Black screen or crash on first launch:** update your GPU drivers and Vulkan packages, then try a fresh prefix (close Steam and back up or rename only this game’s `compatdata` folder before creating a new prefix; it may contain local saves and settings).
 - **Launcher shows a blank window (Heroic method):** re-check that the executable points at the Gryphline launcher inside `drive_c/Program Files/`, not the installer.
 
 ## Gameplay

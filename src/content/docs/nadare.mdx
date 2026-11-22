@@ -1,79 +1,59 @@
 ---
-title: "Nadare Launcher: Play Chaos Zero Nightmare, Arknights, Endfield and More on Linux"
-description: "Nadare is an open-source Linux launcher for anime games. Install Chaos Zero Nightmare, Arknights, Endfield, Punishing: Gray Raven, Stella Sora, Genshin Impact, Honkai Star Rail and more from one Store window. Free AppImage, beta."
+title: "Nadare: Our Linux Launcher for Anime Games"
+description: "Install and play anime games on Linux with Nadare, our own launcher. Download the latest AppImage or Flatpak and follow our illustrated setup guide."
+image: "/images/nadare/store.webp"
 tableOfContents: false
 ---
 
 import NadareGames from '../../components/NadareGames.astro';
+import { NADARE_SITE_URL } from '../../site.config.mjs';
+import { LinkCard, CardGrid } from '@astrojs/starlight/components';
 
-**Nadare** is an open-source launcher that installs and runs anime games on Linux. Open the **Store**, pick a game, press **Install**, then press **Play**. Nadare downloads the game from the publisher, sets up Wine/Proton for you and keeps it updated, with one profile per game. It is in **beta**.
+**Nadare is our own open-source launcher for anime games on Linux.** Pick a game in the **Store**, press **Install**, then **Play**. Nadare downloads supported games from the publisher, sets up Wine/Proton and handles game updates for you.
+
+## Download Nadare
+
+We recommend Flatpak for installation and updates through your software centre. A portable AppImage is also available below.
 
 <NadareGames />
 
-## Get started
-
-1. Download the file that ends in `.AppImage` from the button above (the [latest release](https://github.com/frostlinuxdev/nadare/releases/latest) page).
-2. Let it run. A downloaded file is not allowed to run yet, so double-clicking it right away does nothing at all. Pick one:
-   - **Easiest, no terminal:** install [Gear Lever](https://flathub.org/apps/it.mijorus.gearlever) from your Software Manager (Flathub), then double-click the AppImage and press **Move to the app menu**. Nadare is then in your menu like any other app.
-   - **No extra app:** right-click the AppImage, **Properties**, **Permissions**, tick **Allow executing file as program**, then double-click it.
-   - **Terminal:** `chmod +x Nadare-*.AppImage && ./Nadare-*.AppImage`
-3. Open the **Store**, pick a game and press **Install**.
-
-<img src="/images/nadare/gearlever-open.webp" alt="Gear Lever opening the Nadare AppImage: Launch, or Move to the app menu" loading="lazy" width="400" />
+Open the recommended download with your software centre and press **Install**. It handles future Nadare updates too. If the installer does not open, see <a href={NADARE_SITE_URL + "/flatpak#setup"}>Flatpak setup help</a>.
 
 <details>
-<summary>System requirements</summary>
+<summary>Using the portable AppImage instead?</summary>
 
-A Linux x86_64 desktop (Wayland or X11) with a working Vulkan driver, including its 32-bit support, and glibc 2.35 or newer (Ubuntu 22.04, Debian 12, Fedora 36 or newer, current Arch). If something is missing, run `./Nadare-*.AppImage doctor` in a terminal; it prints the fix. Nadare downloads its own Proton runner on first use.
+Right-click the downloaded file, open **Properties > Permissions**, enable **Allow executing file as program**, then double-click it. [Gear Lever](https://flathub.org/apps/it.mijorus.gearlever) can also add it to your app menu.
 
 </details>
 
-<img src="/images/nadare/store.webp" alt="The Nadare Store: every supported game with its tier and install size" loading="lazy" />
+## Start here
 
-## Supported games
+Our dedicated Nadare site has the full setup guide, supported-games list and help pages:
 
-Every game has a tier. **Verified** means a maintainer installed it through Nadare and played it past the title screen. **Experimental** means the install is covered by tests but has not been played end to end, or needs a workaround.
+<CardGrid>
+  <LinkCard title="First time using Nadare?" href={NADARE_SITE_URL + "/start"} description="Follow the illustrated guide from opening Nadare to installing and playing your first game." />
+  <LinkCard title="Supported games" href={NADARE_SITE_URL + "/games"} description="Check which games are supported and how thoroughly each has been tested." />
+  <LinkCard title="Help and fixes" href={NADARE_SITE_URL + "/help"} description="Find help with installation, sign-in and launching games." />
+</CardGrid>
 
-<img src="/images/nadare/store-detail.webp" alt="A game's Store page: its tier, how it installs and its install size" loading="lazy" />
+[![Nadare's Store, where you choose a game to install](/images/nadare/store.webp)](/images/nadare/store.webp)
 
-<img src="/images/nadare/czn-game-page.webp" alt="Chaos Zero Nightmare's game page in Nadare: Launch, login and the game's news" loading="lazy" />
+## What can I play?
 
-| Game | Tier |
-|---|---|
-| Chaos Zero Nightmare | Verified (install, update, QR login including two-step (OTP) accounts, agreeing to the game's terms, launch) |
-| Arknights, Stella Sora | Verified |
-| Brown Dust 2, Aether Gazer, Punishing: Gray Raven | Verified |
-| Girls' Frontline 2 (Darkwinter build and Haoplay global build), Honkai Impact 3rd | Verified |
-| Genshin Impact, Honkai: Star Rail, Zenless Zone Zero | Verified |
-| Wuthering Waves | Verified |
-| NIKKE | Verified |
-| Arknights: Endfield, Neverness to Everness (direct install), Mongil: Star Dive | Verified |
-| Girls' Frontline 2 (Haoplay launcher), Neverness to Everness (publisher's launcher) | Experimental |
-| Fate/Grand Order (NA) | Experimental, source checkouts only, needs podman and an NVIDIA GPU |
-| Epic Seven, Umamusume: Pretty Derby, Blue Archive (through Steam) | Verified (see below) |
+Supported games include **Chaos Zero Nightmare, Arknights, Stella Sora, Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Wuthering Waves and NIKKE**. See the <a href={NADARE_SITE_URL + "/games"}>supported-games list</a> for each game's status.
 
-## Steam games
+For **Chaos Zero Nightmare**, our [CZN guide](/guides/chaos-zero-nightmare/) walks through installation and STOVE QR sign-in.
 
-Some games come from Steam, not from the publisher. Steam stays the downloader and owner; Nadare adds a **Set up** button that checks the game and fixes what usually goes wrong on Linux, least invasive first, always asking before it changes anything and with **Undo**:
+[![Chaos Zero Nightmare's play page in Nadare, showing Launch and Log in](/images/nadare/czn-game-page.webp)](/images/nadare/czn-game-page.webp)
 
-- **H.264 video** for games whose opening video shows a white window (Umamusume).
-- **Microsoft WebView2** in the game's Wine prefix (Epic Seven's sign-in needs it). The prefix is backed up first.
-- **A better runner** (DW-Proton, or GE-Proton for Girls' Frontline 2 Haoplay) and, on Wayland, **native Wayland**.
+Select a screenshot to view it full size. Screenshots may show an earlier version's layout.
 
-## What is new
+## Useful to know
 
-- **Sandbox** (experimental, off by default): one switch on a game's page hides your home folder, other drives, the session bus, the keyring and the ssh/gpg agents from the game while it plays. It needs `bubblewrap`.
-- **Wuthering Waves: choose SD, HD or UHD** in Settings, taken from Kuro's own bundle index.
-- **Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Wuthering Waves, GFL2 (Haoplay) and NIKKE are Verified.**
-- **Download speed** is shown beside the downloaded size, and a desktop notification tells you when an install, update or repair finishes.
-- **Safer by default:** size and path limits on archives and manifests, a proxy Nadare cannot use is refused instead of going direct, saved logins never go into a plaintext keyring, games no longer inherit common API keys, and logs and support reports mask more secrets.
-- **Steam Set up** keeps its Undo with the Steam installation it was made in.
+- **Wine and Proton are handled for you.** You do not need to install them separately for games downloaded through Nadare.
+- **Sandbox is on by default for games that support it.** It limits the folders and desktop services a game can access. It still allows network access. <a href={NADARE_SITE_URL + "/safety"}>How the Sandbox works</a>.
+- **Steam games stay with Steam.** For supported Steam titles, Nadare offers setup fixes; Steam installs and owns the game.
+- **Use one format:** the AppImage and Flatpak keep separate settings and game lists.
+- **Nadare is community software**, not affiliated with or supported by game publishers. Their terms still apply.
 
-The written guides on this site still apply to every game, and each keeps its manual guide as a fallback.
-
-## Beta notes
-
-- Nadare is unofficial community software and is not affiliated with any game publisher. It may break a game's Terms of Service, so use an account you can afford to lose.
-- Things may break or change between releases. Nadare shows a banner when a new release is out.
-- If something fails, use the manual guide for that game and report it on [GitHub issues](https://github.com/frostlinuxdev/nadare/issues).
-- Source and full docs: [github.com/frostlinuxdev/nadare](https://github.com/frostlinuxdev/nadare).
+Need help? Visit <a href={NADARE_SITE_URL + "/help"}>Nadare Help</a> or [report a problem](https://github.com/frostlinuxdev/nadare/issues). The [source code](https://github.com/frostlinuxdev/nadare) is available under GPL-3.0-only.
