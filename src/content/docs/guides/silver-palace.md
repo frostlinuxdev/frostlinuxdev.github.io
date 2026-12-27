@@ -7,7 +7,6 @@ sidebar:
   label: "Silver Palace"
 image: "/images/silver-palace/thumb.webp"
 heroImage: "/images/silver-palace/hero.webp"
-noindex: true
 status: "works"
 launcher: "heroic"
 protonVersion: ""
@@ -17,6 +16,7 @@ tags: ["silver-palace", "gacha"]
 head: [{"tag": "meta", "attrs": {"name": "keywords", "content": "Silver Palace on Linux, Silver Palace Linux guide, Silver Palace Heroic Proton"}}]
 pagefind: false
 reviewed: 2026-11-17
+forward: "https://nadare.app/games/silver-palace/"
 ---
 This page records the game’s current compatibility information. A complete written installation guide is not available yet.
 

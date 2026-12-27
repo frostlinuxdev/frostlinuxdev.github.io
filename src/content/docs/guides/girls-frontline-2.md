@@ -18,6 +18,7 @@ steamUrl: "https://store.steampowered.com/app/3347400/"
 tags: ["girls-frontline-2", "gacha"]
 nadare: true
 reviewed: 2026-11-17
+forward: "https://nadare.app/games/girls-frontline-2/"
 ---
 
 :::tip[Our launcher: Nadare]

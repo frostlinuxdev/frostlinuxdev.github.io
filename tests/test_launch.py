@@ -22,7 +22,11 @@ class LaunchContent(unittest.TestCase):
             if p.suffix in ('.md', '.mdx'):
                 text = p.read_text()
                 if 'wip: true' in text:
-                    self.assertIn('noindex: true', text, str(p))
+                    # A forward has to stay readable for search engines, or they never follow it.
+                    if re.search(r'(?m)^forward: ', text.split('---', 2)[1]):
+                        self.assertNotIn('noindex: true', text, str(p))
+                    else:
+                        self.assertIn('noindex: true', text, str(p))
                     self.assertIn('pagefind: false', text, str(p))
 
     def test_no_stale_guarantees_or_beta_labels(self):

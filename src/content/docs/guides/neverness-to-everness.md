@@ -22,6 +22,7 @@ steamUrl: "https://store.steampowered.com/app/4508340/"
 tags: ["neverness-to-everness", "gacha"]
 nadare: true
 reviewed: 2026-11-17
+forward: "https://nadare.app/games/neverness-to-everness/"
 ---
 
 :::tip[Our launcher: Nadare]

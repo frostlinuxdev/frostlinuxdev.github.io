@@ -1,0 +1,22 @@
+---
+// A forwarded guide stays readable here, for anyone who wants the manual steps.
+import { getCollection, render } from 'astro:content';
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+
+export async function getStaticPaths() {
+	const guides = await getCollection('docs', ({ id, data }) => id.startsWith('guides/') && Boolean(data.forward));
+	return guides.map((guide) => ({ params: { slug: guide.id.replace(/^guides\//, '') }, props: { guide } }));
+}
+
+const { guide } = Astro.props;
+const { Content, headings } = await render(guide);
+const { forward, sidebar, slug, ...data } = guide.data as Record<string, any>;
+const frontmatter = {
+	...data,
+	noindex: true,
+	pagefind: false,
+	banner: { content: `This is our earlier guide. Nadare is the newer way to play and does the setup for you. <a href="${forward}">See the Nadare page</a>.` },
+};
+---
+
+<StarlightPage frontmatter={frontmatter as any} headings={headings}><Content /></StarlightPage>

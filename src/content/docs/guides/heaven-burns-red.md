@@ -6,7 +6,6 @@ game: "Heaven Burns Red"
 sidebar:
   label: "Heaven Burns Red"
 image: "/images/heaven-burns-red/thumb.webp"
-noindex: true
 status: "untested"
 launcher: "heroic-or-faugus"
 protonVersion: ""
@@ -15,6 +14,7 @@ website: "https://heavenburnsred.yo-star.com/"
 tags: ["heaven-burns-red", "gacha"]
 pagefind: false
 reviewed: 2026-11-17
+forward: "https://nadare.app/games/heaven-burns-red/"
 ---
 This page records the game’s current compatibility information. A complete written installation guide is not available yet.
 

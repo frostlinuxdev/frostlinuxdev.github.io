@@ -13,6 +13,7 @@ website: "https://www.browndust2.com/"
 tags: ["brown-dust-2", "gacha"]
 nadare: true
 reviewed: 2026-11-17
+forward: "https://nadare.app/games/brown-dust-2/"
 ---
 
 :::tip[Our launcher: Nadare]

@@ -64,17 +64,18 @@ function guideGroups() {
 	return [...groups.entries()].map(([label, items]) => ({ label, items, collapsed: false }));
 }
 
-// Guides flagged `noindex: true` stay out of the sitemap (Head.astro adds the robots meta).
+// Guides flagged `noindex: true` (Head.astro adds the robots meta) and guides that forward to
+// another site stay out of the sitemap.
 const noindexUrls = fs
-	.readdirSync(guidesDir)
-	.filter((f) => /\.mdx?$/.test(f) && /^noindex:\s*true/m.test(frontmatter(path.join(guidesDir, f))))
-	.map((f) => `/guides/${f.replace(/\.mdx?$/, '')}/`);
+	.readdirSync(guidesDir, { recursive: true })
+	.filter((f) => /\.mdx?$/.test(f) && /^(noindex:\s*true|forward:)/m.test(frontmatter(path.join(guidesDir, f))))
+	.map((f) => `/guides/${f.replace(/(\/index)?\.mdx?$/, '')}/`);
 
 export default defineConfig({
 	site: process.env.SITE_URL || 'https://frostlinuxdev.github.io',
 	redirects,
 	integrations: [
-		sitemap({ filter: (page) => ![...noindexUrls, ...archiveUrls].some((u) => page.endsWith(u)) }),
+		sitemap({ filter: (page) => !page.endsWith('/old/') && ![...noindexUrls, ...archiveUrls].some((u) => page.endsWith(u)) }),
 		starlight({
 			title: 'FrostLinux',
 			customCss: ['./src/styles/custom.css'],

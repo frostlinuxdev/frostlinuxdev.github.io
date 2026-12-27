@@ -17,9 +17,9 @@ website: "https://honkaiimpact3.hoyoverse.com/"
 protondbTier: "bronze"
 tags: ["honkai-impact-3rd", "gacha"]
 nadare: true
-noindex: true
 pagefind: false
 reviewed: 2026-11-17
+forward: "https://nadare.app/games/honkai-impact-3rd/"
 ---
 
 :::tip[Our launcher: Nadare]

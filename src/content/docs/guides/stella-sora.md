@@ -16,6 +16,7 @@ steamUrl: "https://store.steampowered.com/app/4813850/"
 nadare: true
 tags: ["stella-sora", "gacha"]
 reviewed: 2026-11-17
+forward: "https://nadare.app/games/stella-sora/"
 ---
 
 :::tip[Now on Steam]

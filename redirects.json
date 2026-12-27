@@ -1,14 +1,14 @@
 {
- "/posts/nikkeonlinux/": "/guides/nikke/",
+ "/posts/nikkeonlinux/": "https://nadare.app/games/nikke-goddess-of-victory/",
  "/posts/umamusumeonlinux/": "/guides/umamusume/",
- "/posts/wuwaonlinux/": "/guides/wuthering-waves/",
- "/posts/aethergazeronlinix2026/": "/guides/aether-gazer/",
- "/posts/pgr/": "/guides/punishing-gray-raven/",
- "/posts/chaoszeronightmareonlinux/": "/guides/chaos-zero-nightmare/",
- "/posts/nikkeonlinux/index/heroic/": "/guides/nikke/",
- "/posts/nikkeonlinux/index/protonplus/": "/guides/nikke/",
- "/posts/chaoszeronightmareonlinux2026/": "/guides/chaos-zero-nightmare/",
+ "/posts/wuwaonlinux/": "https://nadare.app/games/wuthering-waves/",
+ "/posts/aethergazeronlinix2026/": "https://nadare.app/games/aether-gazer/",
+ "/posts/pgr/": "https://nadare.app/games/punishing-gray-raven/",
+ "/posts/chaoszeronightmareonlinux/": "https://nadare.app/games/chaos-zero-nightmare/",
+ "/posts/nikkeonlinux/index/heroic/": "https://nadare.app/games/nikke-goddess-of-victory/",
+ "/posts/nikkeonlinux/index/protonplus/": "https://nadare.app/games/nikke-goddess-of-victory/",
+ "/posts/chaoszeronightmareonlinux2026/": "https://nadare.app/games/chaos-zero-nightmare/",
  "/posts/": "/games/",
- "/guides/chaos-zero-nightmare/faugus/": "/guides/chaos-zero-nightmare/",
- "/guides/chaos-zero-nightmare/heroic/": "/guides/chaos-zero-nightmare/"
+ "/guides/chaos-zero-nightmare/faugus/": "https://nadare.app/games/chaos-zero-nightmare/",
+ "/guides/chaos-zero-nightmare/heroic/": "https://nadare.app/games/chaos-zero-nightmare/"
 }

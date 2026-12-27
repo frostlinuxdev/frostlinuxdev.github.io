@@ -7,7 +7,6 @@ sidebar:
   label: "Tower of Fantasy"
 image: "/images/tower-of-fantasy/thumb.webp"
 heroImage: "/images/tower-of-fantasy/hero.webp"
-noindex: true
 status: "untested"
 launcher: "steam"
 protonVersion: "DW-Proton (Dawn Winery) latest"
@@ -19,6 +18,7 @@ steamUrl: "https://store.steampowered.com/app/2064650/"
 tags: ["tower-of-fantasy", "gacha"]
 pagefind: false
 reviewed: 2026-11-17
+forward: "https://nadare.app/games/tower-of-fantasy/"
 ---
 This page records the game’s current compatibility information. A complete written installation guide is not available yet.
 

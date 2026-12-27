@@ -22,6 +22,7 @@ steamUrl: "https://store.steampowered.com/app/3557620/"
 tags: ["blue-archive", "gacha"]
 nadare: true
 reviewed: 2026-11-17
+forward: "https://nadare.app/games/blue-archive/"
 ---
 
 :::tip[Our launcher: Nadare Steam setup]

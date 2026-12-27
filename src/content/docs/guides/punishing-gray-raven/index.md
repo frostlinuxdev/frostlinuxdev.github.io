@@ -16,6 +16,7 @@ website: "https://pgr.kurogames.com/"
 tags: ["pgr", "steam", "proton", "gacha"]
 nadare: true
 reviewed: 2026-11-17
+forward: "https://nadare.app/games/punishing-gray-raven/"
 ---
 
 :::tip[Our launcher: Nadare]

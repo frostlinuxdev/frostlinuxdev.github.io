@@ -22,7 +22,9 @@ const game = data.game;
 const titleTag = head.find((h) => h.tag === 'title');
 const renderedTitle = typeof titleTag?.content === 'string' ? titleTag.content : title;
 const seoTitle = renderedTitle.length > 60 ? title : renderedTitle;
-const headTags = head.filter((h) => h.tag !== 'title');
+const forward: string | undefined = data.forward;
+// A forwarded guide names its new page as the canonical one.
+const headTags = head.filter((h) => h.tag !== 'title' && !(forward && (h.attrs as Record<string, any>)?.rel === 'canonical'));
 
 // Prefer the guide's own card art, then its hero, then the branded default.
 const imagePath = data.image ?? data.heroImage ?? '/images/og-default.png';
@@ -80,6 +82,10 @@ const jsonLd = isHome
 			};
 ---
 
+{forward && <meta http-equiv="refresh" content={`0;url=${forward}`} />}
+{forward && <link rel="canonical" href={forward} />}
+{forward && <script is:inline set:html={`location.replace(${JSON.stringify(forward)})`} />}
+{forward && <style is:inline set:html={'body{visibility:hidden;animation:forward-failed 0s 3s forwards}@keyframes forward-failed{to{visibility:visible}}'} />}
 {headTags.map(({ tag: Tag, attrs, content }) => <Tag {...attrs} set:html={content} />)}
 <title>{seoTitle}</title>
 {

@@ -17,6 +17,7 @@ website: "https://aethergazer.com/"
 tags: ["aether-gazer", "heroic", "proton", "old-gpu", "gacha"]
 nadare: true
 reviewed: 2026-11-17
+forward: "https://nadare.app/games/aether-gazer/"
 ---
 
 :::tip[Our launcher: Nadare]

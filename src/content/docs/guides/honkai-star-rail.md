@@ -16,9 +16,9 @@ onSteam: false
 website: "https://hsr.hoyoverse.com/"
 tags: ["honkai-star-rail", "gacha"]
 nadare: true
-noindex: true
 pagefind: false
 reviewed: 2026-11-17
+forward: "https://nadare.app/games/honkai-star-rail/"
 ---
 
 :::tip[Our launcher: Nadare]

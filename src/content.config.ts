@@ -38,6 +38,8 @@ export const collections = {
 				nadare: z.boolean().optional(),
 				wip: z.boolean().optional(),
 				noindex: z.boolean().optional(),
+				// The page that replaced this guide. Visitors and search engines are sent there.
+				forward: z.string().url().optional(),
 			}),
 		}),
 	}),

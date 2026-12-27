@@ -7,7 +7,6 @@ sidebar:
   label: "Reverse: 1999"
 image: "/images/reverse-1999/thumb.webp"
 heroImage: "/images/reverse-1999/hero.webp"
-noindex: true
 status: "untested"
 launcher: "steam"
 protonVersion: "Proton (default)"
@@ -19,6 +18,7 @@ steamUrl: "https://store.steampowered.com/app/3092660/"
 tags: ["reverse-1999", "gacha"]
 pagefind: false
 reviewed: 2026-11-17
+forward: "https://nadare.app/games/reverse-1999/"
 ---
 This page records the game’s current compatibility information. A complete written installation guide is not available yet.
 

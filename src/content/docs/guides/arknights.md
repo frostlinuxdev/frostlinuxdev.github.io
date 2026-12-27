@@ -16,6 +16,7 @@ nadare: true
 tags: ["arknights", "gacha"]
 head: [{"tag": "meta", "attrs": {"name": "keywords", "content": "Arknights on Linux, Arknights Linux guide"}}]
 reviewed: 2026-11-17
+forward: "https://nadare.app/games/arknights/"
 ---
 
 :::tip[Our launcher: Nadare]

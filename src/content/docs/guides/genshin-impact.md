@@ -20,6 +20,7 @@ website: "https://genshin.hoyoverse.com/"
 tags: ["genshin-impact", "gacha", "aagl", "ttl"]
 nadare: true
 reviewed: 2026-11-17
+forward: "https://nadare.app/games/genshin-impact/"
 ---
 
 :::tip[Our launcher: Nadare]

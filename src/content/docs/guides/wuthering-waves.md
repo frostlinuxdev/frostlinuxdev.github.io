@@ -17,6 +17,7 @@ website: "https://wutheringwaves.kurogames.com/"
 tags: ["wuthering-waves", "steam", "proton", "gacha"]
 nadare: true
 reviewed: 2026-11-17
+forward: "https://nadare.app/games/wuthering-waves/"
 ---
 
 :::tip[Our launcher: Nadare]

@@ -17,6 +17,7 @@ onSteam: false
 tags: ["mongil-star-dive", "gacha"]
 nadare: true
 reviewed: 2026-11-17
+forward: "https://nadare.app/games/mongil-star-dive/"
 ---
 
 :::tip[Our launcher: Nadare]

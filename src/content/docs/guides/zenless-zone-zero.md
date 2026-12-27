@@ -21,6 +21,7 @@ steamUrl: "https://store.steampowered.com/app/4162040/"
 tags: ["zenless-zone-zero", "gacha"]
 nadare: true
 reviewed: 2026-11-17
+forward: "https://nadare.app/games/zenless-zone-zero/"
 ---
 
 :::tip[Our launcher: Nadare]

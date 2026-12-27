@@ -7,7 +7,6 @@ sidebar:
   label: "Epic Seven"
 image: "/images/epic-seven/thumb.webp"
 heroImage: "/images/epic-seven/hero.webp"
-noindex: true
 status: "untested"
 launcher: "steam"
 protonVersion: ""
@@ -19,6 +18,7 @@ tags: ["epic-seven", "gacha"]
 nadare: true
 pagefind: false
 reviewed: 2026-11-17
+forward: "https://nadare.app/games/epic-seven/"
 ---
 This page records the game’s current compatibility information. A complete written installation guide is not available yet.
 

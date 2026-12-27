@@ -15,6 +15,7 @@ protondbTier: "gold"
 steamUrl: "https://store.steampowered.com/app/2668080/"
 tags: ["snowbreak", "gacha"]
 reviewed: 2026-11-17
+forward: "https://nadare.app/games/snowbreak-containment-zone/"
 ---
 
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/vO2B-fh8Sx4" title="YouTube video player" loading="lazy" allowfullscreen></iframe>
